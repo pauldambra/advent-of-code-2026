@@ -16,7 +16,6 @@ function countedNumbers(numbers: number[]): Map<number, number> {
   return new Map(
     [...found].sort((a, b) => {
       if (a[1] > b[1]) return -1
-      if (a[1] == b[1]) return 0
       if (a[1] < b[1]) return 1
       return 0
     })
