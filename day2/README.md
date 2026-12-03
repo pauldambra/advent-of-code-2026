@@ -38,7 +38,12 @@ A robot with program vbgyor would travel a total distance of 30.
 A robot with program vvvvvv would travel a total distance of 35.
 However, the robot's actual program is much longer. Starting at a red waypoint, what distance would the program cause the robot to travel?
 
---- Part Two ---
+---
+
+```
+Part Two ---
+```
+
 Unfortunately, you've confirmed the Elves' suspicions: this program simply won't take the robot far enough.
 
 The Elves would just give the robot a longer program, but some of the keys on their keyboard are broken, so they can't type the letters they need. The only thing they can do is rearrange the colors in the existing program.
